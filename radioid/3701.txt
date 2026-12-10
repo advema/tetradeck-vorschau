@@ -1,0 +1,5 @@
+3701001,HI8RCD,Dominican
+3701002,HI8VP,Vantroi
+3701003,HI8J,Juan
+3701004,HI8R,Rigoberto
+3701005,HI1LT,Loma Del Toro Dx Club

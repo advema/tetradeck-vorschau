@@ -1,0 +1,30 @@
+{
+ "9136847d213c": {
+  "status": "umgesetzt",
+  "text": "Done: the QTH locator in Setup now takes 4, 6, 8 or 10 characters, e.g. JO61EH39RX. \"Standort übernehmen\" fills in all 10."
+ },
+ "e02fd1648175": {
+  "status": "umgesetzt",
+  "text": "Fixed: the \"gesendet\" label on your own messages is now readable in light mode."
+ },
+ "6a4cc7af9318": {
+  "status": "umgesetzt",
+  "text": "Done: \"Zellen in Reichweite\" shows each cell with its frequency next to the dBm, e.g. \"LA 8 · 438,2500 MHz: -61 dBm\"."
+ },
+ "d39119d7ff25": {
+  "status": "umgesetzt",
+  "text": "Fixed: since the move to tetradeck.de no live data arrived. Now every station sends into its own feed with its licence, no key needed, and it switches on by itself because the dashboard is enabled for DB0FLW. Reload TetraDeck with the radio connected; tetradeck.de/DB0FLW fills within a minute."
+ },
+ "83c2a456fa46": {
+  "status": "umgesetzt",
+  "text": "Done: radios without a GPS fix report 0.0000, 0.0000. Such answers are ignored now: no point on the map, no dead spot in the heatmap, and the Messrunde shows \"× ohne gültiges GPS\" for that radio."
+ },
+ "ec151a54eab7": {
+  "status": "umgesetzt",
+  "text": "Thanks for checking! Your radio reports the full ETSI channel word (carrier, band and offset together), and the app read it as a plain carrier number. It is decoded properly now: your two cells show 438,2500 MHz and 439,9500 MHz. Please reload the app once."
+ },
+ "8514fa99882d": {
+  "status": "umgesetzt",
+  "text": "Fixed: \"Dashboard\" now opens in the same tab, so it uses your connected radio directly and shows everything at once. The extra tab only mirrored the radio tab and could stay empty. For a second screen there is a new button \"In neuem Tab öffnen\" at the top right of the dashboard. Close it with the X. Please reload the app once (F5)."
+ }
+}
